@@ -1,5 +1,5 @@
 # ...existing code...
 # Local credentials — fill these in. DO NOT commit this file to source control.
-USERNAME = "admin_surbhib2"
-PASSWORD = "GanpatiGit@1234"
+USERNAME = ""
+PASSWORD = ""
 # ...existing code...
